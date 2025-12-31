@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta de Amor Interactiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="letter-content">
+                        <div class="heart-icon">❤️</div>
+                        
+                        <div class="message">
+                            <div class="page active" id="p1">
+                                <p class="to">To: My Love</p>
+                                <p>Sé que ya no podemos estar juntos...</p>
+                                <span class="page-info">1 / 3</span>
+                            </div>
+                            <div class="page" id="p2">
+                                <p>Pero siempre guardaré lo mejor de nosotros en mi corazón.</p>
+                                <span class="page-info">2 / 3</span>
+                            </div>
+                            <div class="page" id="p3">
+                                <p>Es momento de cerrar este capítulo. Adiós.</p>
+                                <button class="close-btn" onclick="closeCycle(event)">Cerrar Ciclo</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+
+        <div class="controls" id="controls">
+            <button id="prevBtn" onclick="changePage(-1, event)" disabled>Anterior</button>
+            <button id="nextBtn" onclick="changePage(1, event)">Siguiente</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
